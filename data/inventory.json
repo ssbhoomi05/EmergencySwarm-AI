@@ -1,0 +1,52 @@
+[
+  {
+    "id": "INV-SIM-001",
+    "item_name": "Emergency Medical Kits",
+    "category": "medical",
+    "quantity": 180,
+    "unit": "kits",
+    "warehouse": "Central Depot",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "INV-SIM-002",
+    "item_name": "Clean Drinking Water Packs",
+    "category": "water",
+    "quantity": 1200,
+    "unit": "liters",
+    "warehouse": "North Hub",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "INV-SIM-003",
+    "item_name": "All-Weather Family Tents",
+    "category": "shelter",
+    "quantity": 95,
+    "unit": "tents",
+    "warehouse": "Central Depot",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "INV-SIM-004",
+    "item_name": "Ready-to-Eat Ration Boxes",
+    "category": "food",
+    "quantity": 450,
+    "unit": "boxes",
+    "warehouse": "South Staging Yard",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "INV-SIM-005",
+    "item_name": "N95 Smoke Respirator Masks",
+    "category": "safety",
+    "quantity": 800,
+    "unit": "masks",
+    "warehouse": "West Foothills Depot",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  }
+]

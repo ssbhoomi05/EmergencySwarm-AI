@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EmergencySwarm AI | Command Center</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+  <div class="dashboard-layout">
+
+    <!-- DARK SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-mark">ES</div>
+        <div>
+          <h1>EmergencySwarm</h1>
+          <span>AI COMMAND CENTER</span>
+        </div>
+      </div>
+
+      <div class="sidebar-label">WORKSPACE</div>
+
+      <nav class="sidebar-nav">
+        <a href="#overview" class="nav-item active">
+          <span>▦</span> Overview
+        </a>
+        <a href="#disasters-heading" class="nav-item">
+          <span>◈</span> Disaster Monitoring
+        </a>
+        <a href="#agent-control" class="nav-item">
+          <span>⚡</span> AI Agents
+        </a>
+        <a href="#agent-results" class="nav-item">
+          <span>◎</span> Response Results
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="sidebar-status">
+          <span class="status-dot"></span>
+          <div>
+            <strong>System Monitor</strong>
+            <small>Backend connectivity</small>
+          </div>
+        </div>
+        <p>EmergencySwarm AI v1.0</p>
+        <p>Hackathon Prototype</p>
+      </div>
+    </aside>
+
+    <!-- MAIN WORKSPACE -->
+    <div class="workspace">
+
+      <!-- TOP HEADER -->
+      <header class="topbar">
+        <div class="page-heading">
+          <span class="eyebrow">EMERGENCY RESPONSE PLATFORM</span>
+          <h2>Operations Dashboard</h2>
+          <p>Monitor incidents and coordinate emergency response.</p>
+        </div>
+
+        <div class="topbar-actions">
+          <div id="backend-status"
+               class="status-pill status-checking"
+               role="status"
+               aria-live="polite">
+            <span class="status-dot"></span>
+            <span id="backend-status-text">Checking backend...</span>
+          </div>
+
+          <button id="refresh-btn" class="btn-refresh" type="button">
+            ↻ Refresh Data
+          </button>
+        </div>
+      </header>
+
+      <!-- DEMO NOTICE -->
+      <section class="demo-notice" role="note">
+        <span class="notice-badge">DEMO MODE</span>
+        <p class="notice-text">
+          Simulated hackathon data only. These are not live emergency alerts
+          or real-world dispatch instructions.
+        </p>
+      </section>
+
+      <!-- ERROR MESSAGE -->
+      <section id="error-banner" class="error-banner hidden" role="alert">
+        <div class="error-content">
+          <strong>Backend Connection Error</strong>
+          <p id="error-message">Unable to reach the Flask API.</p>
+        </div>
+      </section>
+
+      <main class="main-content">
+
+        <!-- OVERVIEW -->
+        <section id="overview" class="section-block">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow">LIVE DASHBOARD VIEW</span>
+              <h2 class="section-title">Operations Overview</h2>
+            </div>
+            <span id="last-updated" class="last-updated">
+              Waiting for sync...
+            </span>
+          </div>
+
+          <div class="summary-grid">
+
+            <article class="summary-card">
+              <div class="metric-top">
+                <span class="metric-icon blue">◈</span>
+                <span class="metric-tag">MONITORING</span>
+              </div>
+              <span class="card-label">Simulated Disasters</span>
+              <p id="count-disasters" class="card-value">--</p>
+              <span class="card-meta">Active & monitored scenarios</span>
+            </article>
+
+            <article class="summary-card">
+              <div class="metric-top">
+                <span class="metric-icon orange">⌛</span>
+                <span class="metric-tag">PENDING</span>
+              </div>
+              <span class="card-label">Pending Requests</span>
+              <p id="count-requests" class="card-value">--</p>
+              <span class="card-meta">Awaiting allocation</span>
+            </article>
+
+            <article class="summary-card">
+              <div class="metric-top">
+                <span class="metric-icon green">🚚</span>
+                <span class="metric-tag">AVAILABLE</span>
+              </div>
+              <span class="card-label">Available Vehicles</span>
+              <p id="count-vehicles" class="card-value">--</p>
+              <span class="card-meta">Ready in simulated fleet</span>
+            </article>
+
+            <article class="summary-card">
+              <div class="metric-top">
+                <span class="metric-icon purple">▤</span>
+                <span class="metric-tag">TRACKED</span>
+              </div>
+              <span class="card-label">Inventory Records</span>
+              <p id="count-inventory" class="card-value">--</p>
+              <span class="card-meta">Tracked supply categories</span>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- AI AGENT CONTROL CENTER -->
+        <section id="agent-control" class="agent-control">
+
+          <div class="agent-heading">
+            <div>
+              <span class="eyebrow">AUTONOMOUS RESPONSE SYSTEM</span>
+              <h2>AI Agent Control Center</h2>
+              <p>Coordinate assessment, relief supplies and vehicle assignment.</p>
+            </div>
+            <span class="agent-live-tag">● AGENT MODULES</span>
+          </div>
+
+          <div class="agent-buttons">
+            <button id="impact-btn" type="button">
+              ◈ Impact Assessment
+            </button>
+            <button id="supply-btn" type="button">
+              ▤ Supply Allocation
+            </button>
+            <button id="vehicle-btn" type="button">
+              🚚 Vehicle Assignment
+            </button>
+            <button id="full-workflow-btn" type="button">
+              ⚡ Run Full Emergency Response
+            </button>
+          </div>
+
+          <div id="agent-status" role="status"></div>
+          <div id="agent-results"></div>
+
+        </section>
+
+        <!-- DISASTER MONITORING -->
+        <section class="section-block" aria-labelledby="disasters-heading">
+
+          <div class="section-header section-header-wrap">
+            <div>
+              <span class="eyebrow">INCIDENT MANAGEMENT</span>
+              <h2 id="disasters-heading" class="section-title">
+                Disaster Scenarios
+              </h2>
+              <p class="section-subtitle">
+                Simulated incident records from <code>/api/disasters</code>
+              </p>
+            </div>
+
+            <div class="filter-bar" role="group"
+                 aria-label="Filter disasters by type">
+              <button class="filter-btn active" type="button"
+                      data-filter="all">All</button>
+              <button class="filter-btn" type="button"
+                      data-filter="flood">Flood</button>
+              <button class="filter-btn" type="button"
+                      data-filter="cyclone">Cyclone</button>
+              <button class="filter-btn" type="button"
+                      data-filter="earthquake">Earthquake</button>
+              <button class="filter-btn" type="button"
+                      data-filter="wildfire">Wildfire</button>
+            </div>
+          </div>
+
+          <div id="disasters-list" class="disasters-grid">
+            <p class="loading-state">
+              Loading simulated disaster records...
+            </p>
+          </div>
+
+        </section>
+
+      </main>
+
+      <footer class="footer">
+        EmergencySwarm AI · Hackathon Prototype · Simulated Data Only
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

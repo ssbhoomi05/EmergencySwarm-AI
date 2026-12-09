@@ -1,0 +1,53 @@
+[
+  {
+    "id": "REQ-SIM-001",
+    "disaster_id": "DIS-SIM-001",
+    "disaster_type": "flood",
+    "requested_item": "Clean Drinking Water Packs",
+    "quantity": 300,
+    "priority": "high",
+    "status": "pending",
+    "waiting_hours": 14,
+    "location": "Sector A - Lower Basin",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "REQ-SIM-002",
+    "disaster_id": "DIS-SIM-002",
+    "disaster_type": "cyclone",
+    "requested_item": "All-Weather Family Tents",
+    "quantity": 40,
+    "priority": "high",
+    "status": "pending",
+    "waiting_hours": 8,
+    "location": "Sector B - East Harbor",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "REQ-SIM-003",
+    "disaster_id": "DIS-SIM-003",
+    "disaster_type": "earthquake",
+    "requested_item": "Emergency Medical Kits",
+    "quantity": 60,
+    "priority": "critical",
+    "status": "pending",
+    "waiting_hours": 24,
+    "location": "Sector C - North Valley",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "REQ-SIM-004",
+    "disaster_id": "DIS-SIM-004",
+    "disaster_type": "wildfire",
+    "requested_item": "N95 Smoke Respirator Masks",
+    "quantity": 250,
+    "priority": "medium",
+    "status": "fulfilled",
+    "location": "Sector D - West Foothills",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  }
+]

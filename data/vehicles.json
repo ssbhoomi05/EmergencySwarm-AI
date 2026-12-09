@@ -1,0 +1,42 @@
+[
+  {
+    "id": "VEH-SIM-001",
+    "name": "Rescue Boat Alpha",
+    "vehicle_type": "watercraft",
+    "status": "available",
+    "capacity": "12 passengers",
+    "base_location": "East Harbor Dock",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "VEH-SIM-002",
+    "name": "Mobile Medical Van 01",
+    "vehicle_type": "ambulance",
+    "status": "available",
+    "capacity": "4 stretchers",
+    "base_location": "Central Depot",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "VEH-SIM-003",
+    "name": "Supply Cargo Truck 04",
+    "vehicle_type": "truck",
+    "status": "in_transit",
+    "capacity": "5 tons",
+    "base_location": "North Hub",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "VEH-SIM-004",
+    "name": "All-Terrain Utility 02",
+    "vehicle_type": "utility_4x4",
+    "status": "available",
+    "capacity": "1.5 tons",
+    "base_location": "West Foothills Depot",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  }
+]

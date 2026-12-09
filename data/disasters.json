@@ -1,0 +1,54 @@
+[
+  {
+    "id": "DIS-SIM-001",
+    "type": "flood",
+    "title": "Simulated Coastal River Flood",
+    "location": "Sector A - Lower Basin",
+    "severity": "critical",
+    "status": "active",
+    "affected_population": 4200,
+    "reported_at": "Demo Scenario 01",
+    "summary": "Simulated flash flooding along low-lying riverbanks requiring water purification kits and rescue boats.",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "DIS-SIM-002",
+    "type": "cyclone",
+    "title": "Simulated Bay Cyclone Surge",
+    "location": "Sector B - East Harbor",
+    "severity": "high",
+    "status": "monitoring",
+    "affected_population": 6800,
+    "reported_at": "Demo Scenario 02",
+    "summary": "Simulated high-wind coastal storm scenario with shelter capacity and backup generator needs.",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "DIS-SIM-003",
+    "type": "earthquake",
+    "title": "Simulated Ridge Tremor Event",
+    "location": "Sector C - North Valley",
+    "severity": "critical",
+    "status": "active",
+    "affected_population": 3150,
+    "reported_at": "Demo Scenario 03",
+    "summary": "Simulated structural assessment event near ridge transit corridors requiring medical kits and tents.",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  },
+  {
+    "id": "DIS-SIM-004",
+    "type": "wildfire",
+    "title": "Simulated Pine Forest Wildfire",
+    "location": "Sector D - West Foothills",
+    "severity": "moderate",
+    "status": "contained",
+    "affected_population": 950,
+    "reported_at": "Demo Scenario 04",
+    "summary": "Simulated dry-brush wildfire containment drill requiring air masks, water tankers, and evacuation transport.",
+    "data_label": "SIMULATED DEMO DATA",
+    "is_simulated": true
+  }
+]
