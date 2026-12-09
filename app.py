@@ -4,6 +4,7 @@ Serves the emergency operations dashboard frontend and provides JSON API
 endpoints backed by simulated demo JSON files in the data/ folder.
 """
 
+import os
 import json
 from pathlib import Path
 from flask import Flask, jsonify, request, send_from_directory
@@ -284,4 +285,9 @@ def full_workflow_endpoint():
         return jsonify({"error": f"Failed to run full workflow: {exc}"}), 500
         
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=5000, debug=True)
+    # Debug mode is OFF by default; enable locally with: $env:FLASK_DEBUG="1"
+    app.run(
+        host="127.0.0.1",
+        port=int(os.environ.get("PORT", 5000)),
+        debug=os.environ.get("FLASK_DEBUG") == "1",
+    )
